@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Lalezar&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins' , sans-serif;
+}
+
+body {
+    height: 100vh;
+    background-color: #ebf4f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 450px;
+    background: linear-gradient(140deg , #9fccfa , #0974f1);
+    padding: 45px 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgb(0, 0, 0);
+    color: #fff;
+    text-align: center;
+}
+
+.search {
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.search input {
+    flex: 1;
+    line-height: 27px;
+    margin-right: 10px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    padding: 15px  20px; 
+    font-size: 17px;
+}
+
+.btn {
+    width: 55px;
+    height: 55px;
+    cursor: pointer;
+    border-radius: 50%;
+    outline: none;
+    border: none;
+    background-color: azure;
+}
+
+.btn img {
+    width: 20px;
+    margin-top: 7px;
+}
+
+
+.weather img {
+    width: 260px;
+}
+
+.weather h1 {
+    font-size: 85px;
+    font-weight: 600;
+    margin-top: -20px;
+}
+
+.weather h3 {
+    font-size: 40px;
+    font-weight: 500;
+    margin-top: -10px;
+}
+
+.details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.details .col {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.col img {
+    width: 50px;
+    margin-right: 10px;
+}
+
+
+.humidity , .wind {
+    font-size: 25px;
+}
+
+.weather {
+    display: none;
+}
+
+.eror {
+    width: 100%;
+    font-size: 17px;
+    font-weight: 500;
+    text-align: left;
+    padding: 15px 10px 0;
+    display: none;
+}
